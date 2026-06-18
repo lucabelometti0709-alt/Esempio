@@ -2,3 +2,4 @@
 
 * spaghetti amatriciana
 * riso funghi
+* penne carbonara
