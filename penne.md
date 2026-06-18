@@ -5,5 +5,5 @@ famose penne
 ## ingredienti
 
 * penne * uova
-* pancetta
+* guanciale
 
