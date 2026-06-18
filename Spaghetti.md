@@ -4,5 +4,6 @@
 spaghetti migliori del mondo
 
 ##Ingredienti
-*guanciale
-*pomodoro
+* guanciale
+* pomodoro
+* aglio
