@@ -1,3 +1,4 @@
 # Ricette di cucina
 
-*spaghetti amatriciana
+* spaghetti amatriciana
+* penne carbonara
