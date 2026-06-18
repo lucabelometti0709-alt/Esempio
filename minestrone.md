@@ -6,3 +6,4 @@ piatto invernale
 
 * cipolle
 * patate
+* fagioli
